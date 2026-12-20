@@ -2,7 +2,7 @@
   <rect width="1200" height="300" rx="14" fill="#0c0f12"/>
   <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#232a32"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <text x="64" y="78" font-size="22" font-weight="600" letter-spacing="1" fill="#e7eaee">sofyt<tspan fill="#e0a636">.</tspan>mx</text>
+    <text x="64.00" y="78" textLength="68.20" lengthAdjust="spacing" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#e7eaee">sofyt</text><g transform="translate(136.38 73.60) scale(0.01719) translate(-112 -128)"><path d="M160 128H384V224H160A48 48 0 0 1 160 128Z" fill="#e7eaee"/><path d="M128 288H352A48 48 0 0 1 352 384H128Z" fill="#e7eaee"/><circle cx="256" cy="256" r="32" fill="#e0a636"/></g><text x="145.51" y="78" textLength="27.28" lengthAdjust="spacing" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#e7eaee">mx</text>
     <text x="1136" y="78" text-anchor="end" font-size="15" letter-spacing="1.5" fill="#6b747e">a small studio</text>
   </g>
   <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-weight="650" font-size="56" letter-spacing="-1.2">
